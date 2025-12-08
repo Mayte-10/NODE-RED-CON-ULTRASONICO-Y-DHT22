@@ -38,8 +38,8 @@ Antes de ejecutar el flujo, es necesario realizar lo siguiente:
 
 1. Iniciar Node-RED utilizando el comando:
 node-red
-![](        )
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/SIMBOLO%20DEL%20SISTEMA%20PASO%201.jpeg)
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/COMANDO%20NODE%20RED%20PASO%202.PNG)
   
 3. Importar el flujo desde el repositorio correspondiente.
 
@@ -73,13 +73,13 @@ Datos ambientales
 Distancia / Nivel
 
 # Para abrir el servidor coloque la siguiente dirección IP y presione ENTER. 127.0.0.1:1880
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/NODE%20RED%20PASO%203.jpg)
 
 ### COLOCAR EL BLOQUE MQTT IN Y CONFIGURAR DE LA SIGUIENTE FORMA 
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/CONFIGURACION%20MQTTT.PNG)
 
 ### COLOCAR EL BLOQUE JSON Y CONFIGURARLO COMO SE MUESTRA 
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/CONFIGURACION%20JSON.PNG)
 ### AGREGAR 3 FUNCIONES Y EDITARLAS COMO, TEMPERATURA, HUMEDAD Y DISTANCIA RESPECTIVAMENTE 
 
 Configurar. colocando el siguiente código en cada bloque respectivamente:
@@ -98,7 +98,7 @@ msg.payload = msg.payload.DISTANCIA;
 msg.topic = "DISTANCIA";
 return msg;
 ```
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/DASHBOARD%20NODE%20RED.PNG)
 ![](        )
 ![](        )
 
@@ -108,7 +108,7 @@ return msg;
 ![](        )
 
 ### CONFIRMAR CONEXION 
-![](        )
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/conexion%20en%20wokwi%20para%20practica%20node%20red.PNG)
 
 # WOKWI 
 - COLOCAR EL CODIGO SIGUIENTE 
@@ -279,8 +279,8 @@ TempAndHumidity  data = dhtSensor.getTempAndHumidity();
 # AGREGAR LAS LIBRERIAS CORRESPONDIENTES 
 ![](        )
 # COMPILAR 
-
-
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/compilar%20node%20red.PNG)
+![](https://github.com/Mayte-10/NODE-RED-CON-ULTRASONICO-Y-DHT22/blob/main/compilar%20con%20wokwi.PNG)
 Flujo del sistema
 
 1. La ESP32 obtiene los datos
