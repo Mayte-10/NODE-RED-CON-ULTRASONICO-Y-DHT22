@@ -130,7 +130,7 @@ int safetyDistance;
 const char* ssid = "Wokwi-GUEST";
 const char* password = "";
 const char* mqtt_server = "3.121.19.141";
-String username_mqtt="Mayte";
+String username_mqtt="DIPLOMADO";
 String password_mqtt="12345678";
 
 WiFiClient espClient;
@@ -272,7 +272,7 @@ TempAndHumidity  data = dhtSensor.getTempAndHumidity();
     Serial.print("Publish message: ");
     Serial.println(output);
     Serial.println(output.c_str());
-    client.publish("Mayte", output.c_str());
+    client.publish("DIPLOMADO", output.c_str());
   }
 }
 ```
