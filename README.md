@@ -130,7 +130,7 @@ int safetyDistance;
 const char* ssid = "Wokwi-GUEST";
 const char* password = "";
 const char* mqtt_server = "3.121.19.141";
-String username_mqtt="educatronicosiot";
+String username_mqtt="Mayte";
 String password_mqtt="12345678";
 
 WiFiClient espClient;
